@@ -1,0 +1,14 @@
+# Example sshd_config with weak settings
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords no
+PubkeyAuthentication yes
+Ciphers aes256-ctr,aes128-cbc
+MACs hmac-sha2-256,hmac-sha1
+KexAlgorithms curve25519-sha256,diffie-hellman-group14-sha1
+X11Forwarding no
+MaxAuthTries 6
+
+Match User backup
+    PasswordAuthentication yes
